@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flex-css</title>
+    <style>
+        .box-1,
+        .box-2,
+        .box-3 {
+            width: 100px;
+            height: 100px;
+            background-color: olive;
+            color: azure;
+            border: 1px solid rgb(90, 86, 86);
+            text-align: center;
+            padding: 10px;
+        }
+
+        #container {
+            border: 1px solid black;
+            height: 500px;
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="container">
+        <div class="box-1">box-1</div>
+        <div class="box-2">box-2</div>
+        <div class="box-3">box-3</div>
+    </div>
+</body>
+
+</html>
